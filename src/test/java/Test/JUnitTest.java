@@ -39,7 +39,7 @@ public class JUnitTest {
     @Test
     public void testWithdrawWithUnavailableDenominations() {
         // Проверяем снятие суммы, которая не может быть выдана из-за отсутствия необходимых номиналов
-        //atm.withdraw(5000 * 10);
+        atm.withdraw(5000 * 10);
         assertTrue(atm.withdraw(5400));
     }
 }
